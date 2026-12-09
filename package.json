@@ -1,0 +1,20 @@
+{
+  "name": "pico-website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --hot scripts/serve.ts",
+    "build": "bun scripts/build.ts",
+    "preview": "bun scripts/build.ts && bun scripts/serve.ts --dist",
+    "check": "tsc --noEmit && bun scripts/apps-script.ts --check",
+    "test": "bun test test/",
+    "e2e": "playwright test",
+    "assets": "bun scripts/assets.ts",
+    "apps-script": "bun scripts/apps-script.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/bun": "^1.4.4",
+    "typescript": "~6.0.3"
+  }
+}
